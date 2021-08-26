@@ -1,5 +1,5 @@
 ## Overview
-## Timeline
+## Events
 
 ## Characters 
 * [[Name 1]]
