@@ -1,2 +1,3 @@
 ## Connections
-* Connected to [some dude](Name 1)
+* Connected to [[Name 1]]
+## Notes
