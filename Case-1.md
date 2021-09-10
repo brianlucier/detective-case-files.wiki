@@ -2,7 +2,7 @@
 ## Events
 
 ## Characters 
-* [[Name 1]]
+* [[Kurt Blutholz]]
 * [[Name 2]]
 * [[Name 3]]
 * [[Name 4]]
