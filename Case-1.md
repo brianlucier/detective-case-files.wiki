@@ -3,7 +3,7 @@
 
 ## Characters 
 * [[Kurt Blutholz]]
-* [[Name 2]]
+* [[Rupert Owens]]
 * [[Name 3]]
 * [[Name 4]]
 * [[Name 5]]
