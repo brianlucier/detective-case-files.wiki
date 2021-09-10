@@ -5,7 +5,7 @@
 * [[Kurt Blutholz]]
 * [[Rupert Owens]] - Sold watch to the auction house
 * [[Marcus Owens]]
-* [[Name 4]]
+* [[Horatio Dawson]] - was killed, owned a flower shop
 * [[Name 5]]
 * [[Name 6]]
 * [[Name 7]]
