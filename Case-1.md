@@ -3,7 +3,7 @@
 
 ## Characters 
 * [[Kurt Blutholz]]
-* [[Rupert Owens]]
+* [[Rupert Owens]] - Sold watch to the auction house
 * [[Name 3]]
 * [[Name 4]]
 * [[Name 5]]
